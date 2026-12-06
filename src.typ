@@ -234,7 +234,7 @@
  #text(weight: "regular")[Public-key cryptography] ถูกเสนอโดย Diffie และ Hellman ในปี 1976@diffie1976 ระบบการถอดรหัส \
 ช่วยให้ทั้งสองฝ่ายที่ไม่ได้พบกันสามารถติดต่อกันได้ สามารถตกลงในการใช้ Secret Key หรือตรวจสอบ ข้อความผ่าน Open Network ความปลอดภัยของระบบนี้ขึ้นอยู่กับปัญหาทางคณิตศาสตร์ง่ายๆ แต่ แก้ย้อนกลับได้ยาก ระบบแรกๆที่นำมาใช้งานอย่างแพร่หลายคือ  #text(weight: "regular")[Diffie-Hellman Key Exchange] และ  #text(weight: "regular")[RSA]@rsa1978 ซึ่งใช้การคำนวณแบบ Arithmetic modulo ด้วยจำนวนเต็มที่ใหญ่มาก ความปลอดภัยทั้ง สองระบบนี้ผูกติดอยู่กับความยากของ Discrete Logarithm ใน $bb(Z)_p^*$ ย่อมาจากคำว่า  #text(weight: "regular")[Multiplicative Group of Integers Modulo] $p$ และปัญหาแยกตัวประกอบจำนวนเต็มตามลำดับ
 
- ในปี 1958 มี Neal Koblitz และ Victor Miller ได้เสนอแนวคิด ในการเปลี่ยนจากการใช้ \
+ ในปี 1985 มี Neal Koblitz และ Victor Miller ได้เสนอแนวคิด ในการเปลี่ยนจากการใช้ \
 Multiplicative Group ของ Finite Field มาใช้ Group of Points บน Elliptic Curve แทน ข้อสังเกตสำคัญคืออัลกอรีทึมที่เท่าที่รู้จักในการแก้ปัญหา Discrete Logarithm ในกลุ่มจุดบน Elliptic Cueve@koblitz1987@miller1986 ทำงานได้ช้ากว่าอัลกอลิทึมที่ใช้แก้ปัญหาใน $bb(Z)_p^*$ (Multiplicative Group of Integers Modulo $p$) หรือแยกตัวประกอบมาก ด้วยเหตุนี้  #text(weight: "regular")[ECC (Elliptic Curve Cryptography)] จึงเข้ามาแก้ปัญหา และสามารถยกระดับความปลอดภัยได้ในระดับที่เท่ากันโดยใช้ขนาดคีย์ (Key Size) ที่เล็กกว่ามาก คีย์ของ Elliptic Curve ขนาด 256 bit ให้ครอบคุมพอๆ กับคีย์ RSA ที่มีขนาด bit ถึง 3072 bit
 
  ขนาด bit ที่เล็กลงหมายถึงการใช้ Bandwidth และพื้นที่จัดเก็บน้อยลง \
